@@ -4,7 +4,7 @@ Welcome to **SoundCloud Downloader Web**, a fast and easy-to-use tool that allow
 
 ## Features:
 - **Download SoundCloud Tracks**: Quickly download individual SoundCloud tracks.
-- **[Download SoundCloud Playlist](https://soundclouddownloader.io/soundcloud-playlist-downloader)**: Download an entire playlist with one click.
+- **[Download SoundCloud Playlist](https://en.soundclouddownloader.io/soundcloud-playlist-downloader)**: Download an entire playlist with one click.
 - **MP3 Format Support**: Save music in high-quality MP3 format (128kbps, 256kbps, etc.).
 - **Easy-to-use Interface**: A simple, user-friendly interface that makes downloading music a breeze.
 - **No Signup Required**: Start downloading tracks or playlists without the need to create an account.
@@ -12,7 +12,7 @@ Welcome to **SoundCloud Downloader Web**, a fast and easy-to-use tool that allow
 ## How to Use:
 
 ### Step 1: Visit the Website
-Head over to the [SoundCloud Downloader](https://soundclouddownloader.io) homepage.
+Head over to the [SoundCloud Downloader](https://en.soundclouddownloader.io/) homepage.
 
 ### Step 2: Copy Track or Playlist URL
 Find the track or playlist you want to download on SoundCloud. Simply copy the URL of the track or playlist.
@@ -65,7 +65,7 @@ To contribute, follow these steps:
 For any inquiries, issues, or suggestions, feel free to reach out to the project maintainer:
 
 - Email: [support@soundclouddownloader.io]
-- Website: [https://soundclouddownloader.io](https://soundclouddownloader.io)
+- Website: [https://en.soundclouddownloader.io](https://en.soundclouddownloader.io/)
 
 ## Disclaimer
 
